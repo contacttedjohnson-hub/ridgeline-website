@@ -8,7 +8,7 @@
 address: 505 Clubhouse Dr
 city: Lake Wales, FL 33898
 status: For sale
-price: 240000
+price: 225000
 beds: 2
 baths: 2
 sqft: 1678
@@ -20,7 +20,7 @@ lot_size: 4,970 sq ft (0.11 acre)
 mls_number: P4939862
 listing_link:
 description: A two-bedroom villa in Country Club Village with a golf course view, cathedral ceilings, a fireplace, an attached garage and a private courtyard entry. The HOA covers the community pool.
-checked: 2026-10-23, from Ted's MLS input for P4939862
+checked: 2026-12-01, price from Ted (reduced to $225,000 on 2026-12-01); other facts from his MLS input for P4939862, 2026-10-23
 
 detail: Style | Villa (attached)
 detail: Total area | 2,435 sq ft under roof
